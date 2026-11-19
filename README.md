@@ -1,5 +1,7 @@
 # SiMa Site Watch
 
+**This construction safety PPE demo uses SiMa.ai Neat 2.1.3.**
+
 Monitor construction-site video with **SiMa.ai Neat on Modalix**. Detect people,
 highlight workers entering user-defined danger zones, and record missing-hardhat
 or missing-vest observations with timestamps, tracked person IDs, and snapshots.
@@ -80,9 +82,9 @@ the Insight-to-browser leg still uses WebRTC.
 
 ## 1. Prerequisites and setup
 
-- Modalix DevKit with a compatible Neat runtime and device Python environment
+- Modalix DevKit with the Neat 2.1.3 runtime and device Python environment
   containing `pyneat`, NumPy, and OpenCV.
-- Neat Development Environment with Insight running, Python 3.10+, and SSH access
+- Neat 2.1.3 Development Environment with Insight running, Python 3.10+, and SSH access
   to the device without interactive password prompts.
 - This checkout shared between SDK and device at the **same absolute path**.
 - Access to [SiMa Model Zoo](https://developer.sima.ai/software/tools/model-zoo/)
@@ -135,8 +137,8 @@ sima-cli download \
   --dest models
 ```
 
-This is the Model Zoo package selected for this demo. Use a Neat/platform release
-compatible with it; the Model Zoo version alone does not specify your runtime version.
+This is the Model Zoo package selected for this Neat 2.1.3 demo. The Model Zoo
+version alone does not specify your installed runtime version.
 
 ### YOLOv8s PPE — Hugging Face
 
