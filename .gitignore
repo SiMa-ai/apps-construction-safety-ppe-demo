@@ -22,3 +22,6 @@ models/
 *.egg-info/
 build/
 dist/
+
+# Local design review artifacts
+.impeccable/
