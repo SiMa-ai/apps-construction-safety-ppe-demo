@@ -168,7 +168,7 @@ Model binaries and runtime outputs are excluded from Git.
 Upload your demonstration videos to Insight's media library. Source assignment,
 playback, and output-channel selection can then be controlled from the dashboard.
 
-For an existing setup, edit [configs/dashboard.json](configs/dashboard.json).
+For an existing setup, edit `configs/dashboard.json`.
 For a fresh setup, the interactive configurator prompts for device and network
 settings and creates `dashboard.json`, `src1.json`, and `src2.json`:
 
@@ -214,19 +214,19 @@ The initial routing is:
 
 | Camera policy | Insight input | Dashboard/output channel |
 | --- | --- | --- |
-| [configs/src1.json](configs/src1.json) | `src1` | 0 |
-| [configs/src2.json](configs/src2.json) | `src2` | 1 |
+| `configs/src1.json` | `src1` | 0 |
+| `configs/src2.json` | `src2` | 1 |
 
 Leave each route's `video` empty to choose it in the dashboard. Camera files
 contain PPE policy, review duration, and scene-specific polygons. Configurator
 templates start with `zones: []`, so zone-entry alerts begin only after you draw
 and save zones. Existing `src1.json` and `src2.json` may already contain demo
-polygons: redraw them for your own video. The configured demo cameras use
-`zone_membership.mode: "ground_contact"`; the camera template uses
-`either_bottom_corner`. Select the intended policy in each camera JSON.
+polygons: redraw them for your own video. The camera template uses
+`zone_membership.mode: "either_bottom_corner"`; select the intended policy in
+each camera JSON.
 
-These configuration files are tracked. Keep real addresses, video selections,
-and site polygons as local changes when preparing public commits.
+The generated configuration files are ignored by Git so addresses, video
+selections, and site polygons remain local. The example configurations are tracked.
 
 ## 4. Run the demo
 

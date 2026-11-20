@@ -11,6 +11,9 @@ node_modules/
 # Runtime output and local zone backups
 runs/
 configs/zone-history/
+configs/dashboard.json
+configs/src1.json
+configs/src2.json
 *.tmp
 
 # Downloaded media and local model artifacts
