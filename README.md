@@ -18,29 +18,6 @@ This is a demonstration of visual safety monitoring. Zones approximate ground
 contact in the image; they do not measure physical clearance. Person IDs apply
 only within a camera session.
 
-## Dashboard screenshots
-
-The dashboard combines annotated camera views with recorded PPE and danger-zone
-findings. These captures use the configured demo videos and actual review records.
-
-![SiMa Site Watch dashboard with two annotated camera views and safety alerts](docs/screenshots/ppe-dashboard.png)
-
-### Alert review
-
-Open a finding to inspect its recorded snapshot, zone, and track details.
-
-![Recorded PPE finding and its evidence snapshot](docs/screenshots/ppe-alert-review.png)
-
-### Performance details
-
-Camera details show measured processing throughput and stage timing statistics.
-These values describe the captured session; they are not end-to-end latency.
-
-![Dashboard camera performance details](docs/screenshots/ppe-performance.png)
-
-The PNG files in [`docs/screenshots`](docs/screenshots/) are available for
-presentations. Overview and alert captures are 3840 × 2160 pixels (16:9).
-
 ## Architecture
 
 The diagram shows the **direct video transport** configuration. Each camera has
