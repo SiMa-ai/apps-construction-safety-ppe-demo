@@ -29,7 +29,6 @@ dist/
 # Local design review artifacts
 .impeccable/
 
-# Local design notes and captured demo evidence
+# Local design notes
 DESIGN.md
 PRODUCT.md
-docs/screenshots/
